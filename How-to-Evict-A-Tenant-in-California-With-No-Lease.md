@@ -1,0 +1,3 @@
+**FastEvictionService addresses the unique scenario of evicting a tenant in California with no lease. Landlords can access expert guidance, legal resources, and essential information to navigate the eviction process successfully, ensuring compliance with state regulations.**
+**For more information please visit:**
+**[https://www.fastevictionservice.com/how-to-evict-tenant/](https://www.fastevictionservice.com/how-to-evict-tenant/)**
